@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 1</title>
+    <style>
+        .task-container{
+            display: flex;
+            
+        }
+        .task-left{
+            border: 2px solid hotpink;
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 500px;
+            background-color: gray;
+        }
+        .task-right{
+            border: 2px solid tan;
+            min-height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 730px;
+            background-color: tan;
+        }
+
+
+        @media screen and (max-width:630px) {
+           .task-container{
+            display: flex;
+            flex-direction: column;
+           }
+           .task-left{
+            width: 625px;
+           }
+           .task-right{
+            width: 625px;
+           }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="task-container">
+            <div class="task-left">
+                <h3>left</h3>
+            </div>
+            <div class="task-right">
+                <h4>right</h4>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
